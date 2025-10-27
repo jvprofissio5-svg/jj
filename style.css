@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(270deg, black, rgb(236, 255, 127), gray);
+    background-size: 600% 600%;
+    animation: gradientMove 10s ease infinite;
+    font-family: Arial, sans-serif;
+    color: yellow;
+}
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+
+}
+h1 {
+    color: white;
+    text-align: center;
+}
+p {
+    font-size: 18px;
+    text-align: justify;
+}
+img {
+    width: 200px;
+    height: 200px;
+    border-radius:10px;
+}
+nav {
+    text-align: center;
+
+}
+
